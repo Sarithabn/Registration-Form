@@ -1,2 +1,11 @@
 # Registration-Form
-Simple Web Page for Registration
+A simple web page for registration.
+
+## Features
+- User registration form
+- Basic validation
+
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
